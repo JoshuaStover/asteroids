@@ -11,3 +11,4 @@ wheels/
 
 # Testing artifacts
 game_state.jsonl
+game_events.jsonl
